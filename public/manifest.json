@@ -1,0 +1,10 @@
+{
+  "name": "Bani App",
+  "short_name": "Bani",
+  "description": "Aplikasi pencatatan keluarga dan silsilah bani",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#FAFAFA",
+  "theme_color": "#0A7C6E",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Bani App">
+  <defs>
+    <linearGradient id="g" x1="18" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A7C6E"/>
+      <stop offset="0.58" stop-color="#0A7C6E"/>
+      <stop offset="1" stop-color="#FF6B35"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#FAFAFA"/>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="url(#g)"/>
+  <circle cx="64" cy="38" r="12" fill="#F59E0B"/>
+  <circle cx="38" cy="78" r="10" fill="#FAFAFA"/>
+  <circle cx="90" cy="78" r="10" fill="#FAFAFA"/>
+  <path d="M60 49c-9 10-15 19-19 28M68 49c9 10 15 19 19 28" fill="none" stroke="#FAFAFA" stroke-width="7" stroke-linecap="round"/>
+  <path d="M38 78h52" fill="none" stroke="#F59E0B" stroke-width="6" stroke-linecap="round"/>
+  <text x="64" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#FAFAFA">ب</text>
+</svg>
